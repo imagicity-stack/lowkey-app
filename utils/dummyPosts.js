@@ -1,0 +1,58 @@
+export const dummyPosts = [
+  {
+    id: '1',
+    title: 'Late-night thoughts',
+    content: 'Feeling the city lights and wondering where life is taking me next. Needed to share.',
+    city: 'Mumbai',
+    category: 'Stress',
+  },
+  {
+    id: '2',
+    title: 'Crush at the cafe',
+    content: 'Saw someone at the coffee shop today and couldnt stop smiling. Do I say hi next time?',
+    city: 'Bengaluru',
+    category: 'Crush',
+  },
+  {
+    id: '3',
+    title: 'Missing family dinners',
+    content: 'Living away from home is hard. Sunday dinners feel empty without my folks around.',
+    city: 'Delhi',
+    category: 'Family',
+  },
+  {
+    id: '4',
+    title: 'Job hunt blues',
+    content: 'Interviews and rejections have been rough. Trying to stay hopeful and keep applying.',
+    city: 'Hyderabad',
+    category: 'Stress',
+  },
+  {
+    id: '5',
+    title: 'Weekend laughter',
+    content: 'Friends dragged me to a comedy show and it was the best reset I needed this week.',
+    city: 'Pune',
+    category: 'Fun',
+  },
+  {
+    id: '6',
+    title: 'Tiny wins',
+    content: 'Cooked my first full meal without burning anything. Feeling proud of the small steps!',
+    city: 'Chennai',
+    category: 'Joy',
+  },
+  {
+    id: '7',
+    title: 'Heart talks',
+    content: 'Told my best friend how much they mean to me. Vulnerability is scary but worth it.',
+    city: 'Jaipur',
+    category: 'Love',
+  },
+  {
+    id: '8',
+    title: 'Morning run',
+    content: 'Started jogging again. The quiet streets at sunrise make me feel alive.',
+    city: 'Chandigarh',
+    category: 'Wellness',
+  },
+];
