@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "LOWKEY",
+    "slug": "lowkey",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": ["**/*"],
+    "sdkVersion": "51.0.0"
+  }
+}
